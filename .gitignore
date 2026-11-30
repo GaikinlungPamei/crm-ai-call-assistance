@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+build/
+.dart_tool/
+.idea/
+.vscode/
+*.log
+*.db
+.env.local
+
+# private docs
+docs/*.docx
+docs/startUp.txt
+docs/START.md
+
+# local-only notes, docs, AI files
+*.md
+*.txt
+!requirements.txt
+*.doc
+*.docx
+*.pdf
+docs/
+data/
+.claude/
+CLAUDE.md
+AGENTS.md
